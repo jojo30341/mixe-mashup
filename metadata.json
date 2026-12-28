@@ -1,0 +1,6 @@
+{
+  "name": "HarmoKey Studio",
+  "description": "Studio open source de mixage harmonique, détection de tonalité Camelot, analyse BPM, séparation stems et double platine DJ dans le navigateur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
